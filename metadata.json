@@ -1,0 +1,5 @@
+{
+  "name": "Metric Dimension Visualizer",
+  "description": "A tool to visualize metric analysis dimensions from Excel files, featuring hierarchical mind maps and cross-domain relationship linking.",
+  "requestFramePermissions": []
+}
